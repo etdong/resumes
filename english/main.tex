@@ -1,0 +1,233 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Eric Dong} \\ \vspace{4pt}
+    \small +86 173 5850 0065 $|$ \href{mailto:x@x.com}{\underline{eric@donger.ca}} $|$ 
+    \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/etdong}} $|$
+    \href{https://github.com/...}{\underline{github.com/etdong}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Alberta}{Sep. 2021 -- Expected May 2026}
+      {Software Engineering, BSc. Co-op Program}{Edmonton, AB, Canada}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Research Intern}{Oct. 2025 -- Present}
+      {Sichuan University Qingdao Research Academy}{Qingdao, Shandong, China}
+      \resumeItemListStart
+        \resumeItem{Researching effectiveness and efficiency of applying reinforcement learning in long context language models}
+        \resumeItem{Participating in experiments comparing the accuracy of deep learning human pose, hand, and face identifiers}
+        \resumeItem{Developing a medical examination web app \textbf{Medichek} for medication tracking using \textbf{MediaPipe} and \textbf{Tensorflow}}
+    \resumeItemListEnd
+
+  \resumeSubheading
+      {Software Project Manager Co-op}{May. 2025 -- Aug. 2025}
+      {SINOSEAL}{Chengdu, Sichuan, China}
+      \resumeItemListStart
+        \resumeItem{Implemented a locally-deployed agentic LLM \textbf{iSeal} for internal use to aid in information and process management}
+        \resumeItem{Utilized \textbf{Docker Compose}, \textbf{RagFlowPlus}, \textbf{ElasticSearch}, and \textbf{Qwen3} on the Huawei Atlas 800i A2 inference server}
+        \resumeItem{Coordinated contractors and employees to complete project phases upholding deadlines and quality standards}
+        \resumeItem{Integrated a multifaceted, scalable, international management approach to future company project development}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Automation Test Engineer Co-op}{Jan. 2024 -- Aug. 2024}
+      {Lumentum}{Ottawa, ON, Canada}
+      \resumeItemListStart
+        \resumeItem{Developed optical test automation and QA software in \textbf{C\#} and \textbf{VB.NET} with a team of 6 engineers}
+        \resumeItem{Reduced optical power meter response time by 2 orders of magnitude from 50 milliseconds to 50 microseconds}
+        \resumeItem{Improved response time of GPIO and SPI devices by \textbf{71.4\%} via device driver optimization}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {Drive Systems Team Lead}{Sep. 2023 – Jan. 2024}
+      {Space Exploration Alberta Robotics}{Edmonton, AB, Canada}
+      \resumeItemListStart
+        \resumeItem{Led a team of 4 engineers to develop a rover drive system in Python integrating MoveIT and NAV2 frameworks}
+        \resumeItem{Implemented Ackerman steering algorithms and improved crash avoidance/detection to reduce crashes by 30\% }
+        \resumeItem{Ensured rover met the safety standards as per the University Rover Challenge (URC) and the Canadian International
+Rover Challenge (CIRC) requirements and guidelines
+}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      
+      \resumeProjectHeading
+          {\textbf{WebHunt} $|$ \emph{React, TypeScript, JavaScript, Express.js, Node.js, socket.io, Passport, MongoDB}}{Mar. 2025}
+          \resumeItemListStart
+            \resumeItem{Developed \textbf{TypeScript}-based WordHunt web game with \textbf{React}, \textbf{Node.js}, \textbf{Express}, and \textbf{MongoDB}}
+            \resumeItem{Implemented real-time sychronized multiplayer gameplay functionality using \textbf{socket.io} up to 16 players}
+            \resumeItem{Integrated Google authentication with \textbf{Passport} and user statistics tracking to enhance user engagement}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{mitosu!} $|$ \emph{Tensorflow, Python, MongoDB, React, JavaScript, Express.js, Node.js}}{Mar. 2025 -- May. 2025}
+          \resumeItemListStart
+            \resumeItem{Created song recommendation system in \textbf{Python} for the popular rhythm game osu! using \textbf{Tensorflow}}
+            \resumeItem{Built secure REST API for user data using \textbf{Express.js}, \textbf{Node.js}, \textbf{MongoDB}, and \textbf{React}}
+            \resumeItem{Applied Bayesian Personalized Ranking using matrix factorization optimized with stochastic gradient descent}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Asteroids AI} $|$ \emph{Python, SciKit Learn}}{Sep. 2024 -- Dec. 2024}
+          \resumeItemListStart
+            \resumeItem{Wrote an Asteroids (Kessler Game) fuzzy AI controller in \textbf{Python} using \textbf{SciKit-Learn} and \textbf{SciKit-Fuzzy}}
+            \resumeItem{Implemented genetic reinforcement learning optimization algorithm for controller shooting and movement}
+            \resumeItem{Awarded 2nd place overall in local Kessler Game Fuzzy Controller competition}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C/C++, JavaScript/TypeScript, HTML/CSS, C\#, VB.NET, SQL, Rust} \\
+     \textbf{Libs/Frameworks}{: React, Node.js, Express.js, TensorFlow, Keras, SKLearn, Elastic, Pandas, NumPy, Matplotlib, JUnit} \\
+     \textbf{Developer Tools}{: Git, Docker, AWS, Android Studio, MongoDB, Visual Studio, PyCharm, Google Cloud} \\
+     \textbf{Miscellaneous}{: REST, Atlassian, Data Structures \& Algorithms, Relational and Vector Databases, Embeddings, Agile}
+    }}
+ \end{itemize}
+
+\begin{center}Open to relocation. References provided upon request.\end{center}
+
+%-------------------------------------------
+\end{document}
